@@ -1,16 +1,16 @@
 # Recursos
 
-Só entra material aberto e conferido. A lista completa por tópico continua no `ROADMAP.md`.
+Só entra o que está no board do Miro ou material aberto e conferido. A lista completa por tópico continua no `ROADMAP.md`.
 
 ## 1.1 Fundamentos
-- **[CS50T, notas da semana 1](https://cs50.harvard.edu/technology/2017/notes/1/)** · notas de curso (Harvard) · secundária, boa base
-  Responde: o que são CPU, RAM, disco e como se relacionam; hierarquia de memória.
-- **[Teach Yourself Programming in Ten Years, Norvig](https://norvig.com/21-days.html)** · artigo · seção "Answers"
-  Responde: quanto tempo cada operação leva (cache, RAM, disco, rede), em ordem de grandeza.
-- **[CS50 for Business, notas da semana 2](https://cs50.harvard.edu/business/2017/notes/2/)** · notas de curso
-  Responde: compilada x interpretada.
-- **[Manual do PHP: OPcache](https://www.php.net/manual/en/book.opcache.php)** · documentação oficial · primária
-  Responde: o que o OPcache guarda e por quê.
+Materiais do board:
+- **[CS50T, semana 1](https://cs50.harvard.edu/technology/2017/weeks/1/)** · aula de curso (Harvard) · base do tópico
+  Responde: como funciona um computador (CPU, RAM, disco), como os programas rodam, sistemas operacionais.
+- **[CS50 for Business, semana 2](https://cs50.harvard.edu/business/2017/weeks/2/)** · aula de curso (Harvard)
+  Responde: linguagem compilada x interpretada.
+- **Linux (Ubuntu ou Debian)** · vídeo do YouTube no card · ⚠️ URL incompleta: pegar no card do Miro.
+- **[Linux: 100 comandos essenciais](https://medium.com/@prateek.malhotra004/linux-command-cheat-sheet-100-essential-commands-for-system-administration-and-development-6ee91049d71a)** · artigo (Medium) · introdutório
+  Responde: comandos básicos de administração e desenvolvimento.
 
 ## Comunidades
 (a pesquisar quando surgir uma pergunta que peça experiência prática)
