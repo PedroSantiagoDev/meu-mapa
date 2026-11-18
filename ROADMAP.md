@@ -1,7 +1,7 @@
 # O Mapa do Arquiteto: trilha de estudo
 
 Extraído em 2026-11-05 do board [ROADMAP - Seguir essa porra](https://miro.com/app/board/uXjVH7iQSVk=/).
-Estado atual do aluno: ver `PROGRESSO.md`. Regras das sessões: ver `AGENTS.md`.
+Estado atual do aluno: ver `PROGRESSO.md`. Regras das sessões e prova da Fase 1: ver `AGENTS.md`.
 
 ## Como ler esta trilha
 
@@ -9,7 +9,6 @@ Estado atual do aluno: ver `PROGRESSO.md`. Regras das sessões: ver `AGENTS.md`.
 - **A ordem dos subtópicos é a vertical do board, ou das setas quando existem.** O board não numera os subtópicos.
 - `(sem link)`: o card não tem material no board. O mentor indica uma fonte verificada na sessão.
 - `+`: material que está no board, mas sem card ligado a ele. Foi encaixado aqui por proximidade ou assunto.
-- ⚠️ **URL incompleta:** o `?v=` do vídeo não pôde ser extraído do board. Abra pelo card no Miro e cole o link aqui.
 
 ---
 
@@ -17,20 +16,20 @@ Estado atual do aluno: ver `PROGRESSO.md`. Regras das sessões: ver `AGENTS.md`.
 
 ## 1.1 Fundamentos
 Base: [CS50T semana 1](https://cs50.harvard.edu/technology/2017/weeks/1/)
-- [ ] Como funciona um computador (sem link): indicados pelo mentor: [CS50T notas da semana 1](https://cs50.harvard.edu/technology/2017/notes/1/) (CPU, RAM, discos, hierarquia de memória); [latências de Norvig](https://norvig.com/21-days.html) (seção "Answers")
+- [ ] Como funciona um computador (sem link)
 - [ ] Como os programas rodam na memória (sem link)
 - [ ] Como os processadores funcionam (sem link)
 - [ ] Sistemas Operacionais (sem link)
-- [ ] Linguagem compilada x interpretada: [CS50 for Business semana 2](https://cs50.harvard.edu/business/2017/weeks/2/); indicados pelo mentor: [notas da semana 2](https://cs50.harvard.edu/business/2017/notes/2/); [Educative](https://www.educative.io/blog/compiled-vs-interpreted-language) (trade-offs, bytecode, JIT); [manual do PHP sobre OPcache](https://www.php.net/manual/en/book.opcache.php)
-- [ ] Linux (Ubuntu ou Debian): ⚠️ vídeo do YouTube no card; [100 comandos essenciais](https://medium.com/@prateek.malhotra004/linux-command-cheat-sheet-100-essential-commands-for-system-administration-and-development-6ee91049d71a)
+- [ ] Linguagem compilada x interpretada: [CS50 for Business semana 2](https://cs50.harvard.edu/business/2017/weeks/2/)
+- [ ] Linux (Ubuntu ou Debian): [vídeo, Curso em Vídeo](https://www.youtube.com/watch?v=6nN2EglOqCM); [100 comandos essenciais](https://medium.com/@prateek.malhotra004/linux-command-cheat-sheet-100-essential-commands-for-system-administration-and-development-6ee91049d71a)
 
 ## 1.2 Escolha uma linguagem
 Opções do board: C#, Java, Go, Python, PHP, Rust, JavaScript, Ruby, C++.
 **Escolhida: PHP**, em tudo (2026-11-10). Segunda linguagem: reavaliar depois da prova da Fase 1.
 Base: [CS50 Python](https://cs50.harvard.edu/python/), depois [CS50x](https://cs50.harvard.edu/x/)
-- [ ] Lógica de programação: indicado pelo aluno: [erros comuns, Sibelius](https://sibelius.github.io/zettelkasten/mentorship/common-mistakes-of-developers) (lógica como fundamento; exercícios no estilo LeetCode; código como entradas, transformações e saídas). Prática em `experimentos/1.2-logica/`. Desde 2026-11-15, estudada junto com o item de algoritmos abaixo (decisão do aluno): cada algoritmo serve de exercício de lógica
+- [ ] Lógica de programação: indicado pelo aluno: [erros comuns, Sibelius](https://sibelius.github.io/zettelkasten/mentorship/common-mistakes-of-developers) (lógica como fundamento; exercícios no estilo LeetCode; código como entradas, transformações e saídas). Estudada junto com o item de algoritmos abaixo: cada algoritmo serve de exercício de lógica
 - [ ] Algoritmos e estruturas de dados: [CS50x](https://cs50.harvard.edu/x/). Complemento indicado pelo aluno em 2026-11-13: [The Last Algorithms Course You'll Need, ThePrimeagen](https://frontendmasters.com/courses/algorithms/) (grátis com conta, cerca de 9h20, em TypeScript: implementar em PHP). Prática em estilo kata, como no [kata-machine](https://github.com/ThePrimeagen/kata-machine): reimplementar do zero, sem consulta, em dias diferentes
-  - PDFs locais do aluno (2026-11-13): `guia_algoritmo+e+estrutura+de+dados_wainejr_NOV24-3.pdf` (Waine Oliveira Jr., 23 páginas: mapa de tópicos e listas de problemas, não ensina; presume for/if/while) e `Algoritmos - Teoria e Prática` (Cormen, 1042 páginas: referência por seção, não para ler inteiro). Seções do Cormen para este subtópico: 2.1 Ordenação por inserção, 2.2 Análise de algoritmos, 10.1 Pilhas e filas, 10.2 Listas ligadas. Os capítulos 4 e 5 (recorrências, probabilidade) ficam fora
+  - PDFs locais do aluno (2026-11-13): `guia_algoritmo+e+estrutura+de+dados_wainejr_NOV24-3.pdf` (Waine Oliveira Jr., 23 páginas, em `arquivo/`: mapa de tópicos e listas de problemas, não ensina; presume for/if/while. Usar só aqui na 1.2, como lista de problemas: não estudar inteiro) e `Algoritmos - Teoria e Prática` (Cormen, 1042 páginas: referência por seção, não para ler inteiro). Seções do Cormen para este subtópico: 2.1 Ordenação por inserção, 2.2 Análise de algoritmos, 10.1 Pilhas e filas, 10.2 Listas ligadas. Os capítulos 4 e 5 (recorrências, probabilidade) ficam fora
 - [ ] Paradigmas: Procedural (sem link)
 - [ ] Paradigmas: Funcional (sem link)
 - [ ] Paradigmas: Orientação a Objetos: abstração, herança, polimorfismo, encapsulamento (sem link)
@@ -158,7 +157,7 @@ Visão geral: [vídeo](https://youtu.be/yZRd_EWUs1g)
 - [ ] Sem getters e setters: [vídeo](https://youtu.be/PXHqooNlkVM)
 
 ## 2.6 Princípios de qualidade de código
-Vídeo: ⚠️ YouTube no card. Livro: [O Programador Pragmático](https://amzn.to/3FDkVGS)
+Vídeo: [YAGNI](https://www.youtube.com/watch?v=wjtfJ9c4KdM). Livro: [O Programador Pragmático](https://amzn.to/3FDkVGS)
 - [ ] DRY
 - [ ] KISS
 - [ ] YAGNI
@@ -290,7 +289,7 @@ Base: [Performance, capacidade e escalabilidade](https://fidelissauro.dev/perfor
 - [ ] + [Back-of-the-envelope](https://bytebytego.com/courses/system-design-interview/back-of-the-envelope-estimation)
 
 ## 3.12 Escalabilidade e Performance
-Base: [Scale from zero to millions](https://bytebytego.com/courses/system-design-interview/scale-from-zero-to-millions-of-users). Vídeo novo: ⚠️ YouTube na descrição do card.
+Base: [Scale from zero to millions](https://bytebytego.com/courses/system-design-interview/scale-from-zero-to-millions-of-users). Vídeo: [do zero a um milhão de usuários](https://www.youtube.com/watch?v=9g7twJrXqoY).
 - [ ] Vertical vs horizontal: [GeeksforGeeks](https://www.geeksforgeeks.org/system-design-horizontal-and-vertical-scaling/)
 - [ ] Elasticidade (auto scaling): [GeeksforGeeks](https://www.geeksforgeeks.org/scalability-and-elasticity-in-cloud-computing/)
 - [ ] Load balancing: [GeeksforGeeks](https://www.geeksforgeeks.org/what-is-load-balancer-system-design/)
@@ -371,15 +370,23 @@ Indicado pelo aluno em 2026-11-08: [categoria Mentorship do zettelkasten](https:
 |---|---|---|
 | Praticar lógica, algoritmos e estruturas de dados; pensar em entradas, transformações e saídas | [Erros comuns](https://sibelius.github.io/zettelkasten/mentorship/common-mistakes-of-developers) | 1.2, com prática contínua |
 | Não ficar só no que já domina; aprender mais de uma linguagem, banco e paradigma | [Erros comuns](https://sibelius.github.io/zettelkasten/mentorship/common-mistakes-of-developers) | Adiado: só PHP até a prova da Fase 1 (decisão de 2026-11-10); bancos diferentes na 2.1 |
-| Dominar o terminal e o editor; saber depurar e instrumentar o código | [Erros comuns](https://sibelius.github.io/zettelkasten/mentorship/common-mistakes-of-developers) | Linux (1.1) e `horizon` |
+| Dominar o terminal e o editor; saber depurar e instrumentar o código | [Erros comuns](https://sibelius.github.io/zettelkasten/mentorship/common-mistakes-of-developers) | Linux (1.1) |
 | Programar com testes automatizados, código desacoplado e revisão de código | [Erros comuns](https://sibelius.github.io/zettelkasten/mentorship/common-mistakes-of-developers) | 2.2, 2.7 e 2.9 |
 | Escrever RFC e fazer prova de conceito antes de codar; estudar system design e escala | [Erros comuns](https://sibelius.github.io/zettelkasten/mentorship/common-mistakes-of-developers) | Fase 3 e fase final |
-| Melhorar fazendo: resolver problemas clássicos e reinventar a roda das suas ferramentas | [Habilidades técnicas](https://sibelius.github.io/zettelkasten/mentorship/improve-technical-skills) | Experimentos da trilha |
+| Melhorar fazendo: resolver problemas clássicos e reinventar a roda das suas ferramentas | [Habilidades técnicas](https://sibelius.github.io/zettelkasten/mentorship/improve-technical-skills) | Experimentos da trilha e API de carteira |
 | Estudar todo dia, mesmo que pouco; resolver problemas em vez de só consumir conteúdo | [Consistência](https://sibelius.github.io/zettelkasten/mentorship/how-to-maintain-consistency-in-studying) | Toda sessão |
 | A maior armadilha é não entender o que se está fazendo; copiar código é aceitável se você entender cada linha | [Armadilhas](https://sibelius.github.io/zettelkasten/mentorship/what-are-the-biggest-pitfalls-in-the-field-of-development), [copiar e colar](https://sibelius.github.io/zettelkasten/mentorship/is-it-bad-to-copy-and-paste-code) | Toda sessão |
 | Focar em conceitos, porque tecnologia nova costuma implementar conceitos que já existem; estudar a teoria e construir projetos | [Estrutura de aprendizado](https://sibelius.github.io/zettelkasten/mentorship/learning-structure) | Toda a trilha |
 | Sênior tem profundidade, amplitude, maturidade e lida com incerteza e trade-offs | [Júnior vs sênior](https://sibelius.github.io/zettelkasten/mentorship/junior-vs-senior) | Referência para as fases 2 e 3 |
 | Compartilhar o conhecimento: escrever, aprender em público e participar de comunidades | [Erros comuns](https://sibelius.github.io/zettelkasten/mentorship/common-mistakes-of-developers), [consistência](https://sibelius.github.io/zettelkasten/mentorship/how-to-maintain-consistency-in-studying) | Opcional: publicar a partir de `notas/` |
+
+## Leituras complementares (fora do board)
+Indicadas no guia "como evoluir de júnior a pleno usando IA" (2026-11-18). Texto, sem vídeo.
+- [Manual do PHP](https://www.php.net/manual/pt_BR/): fonte primária para tudo da linguagem
+- [PHP: The Right Way](https://phptherightway.com/): boas práticas modernas, de padrões de código a testes e segurança
+- [Documentação do PHPUnit](https://docs.phpunit.de/): testes dos katas e da prova da Fase 1
+- *Make It Stick* (Brown, Roediger, McDaniel): a ciência por trás de se testar e espaçar revisões
+- *Designing Data-Intensive Applications* (Kleppmann): da Fase 2 em diante (já está nas referências do board)
 
 ---
 
