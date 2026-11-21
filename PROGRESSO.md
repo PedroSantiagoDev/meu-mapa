@@ -3,6 +3,7 @@
 ## Agora
 - **Recomeço do zero em 2026-11-18.** Nada do histórico anterior vale como veredito.
 - **Tópico atual:** 1.1 Fundamentos, "Linguagem compilada x interpretada" (nota inicial em `notas/fundamentos.md`).
+- **Próxima sessão (2026-11-21):** revisão da 1.1 "Como funciona um computador" e depois a nota sem consulta `notas/1.1-linguagem-compilada-interpretada.md` (compilado x interpretado; C no Mac ARM x Python; as duas perdas do interpretado e o porquê; bytecode/VM x VirtualBox; experimento do `teste.php`). Prática, quebra, erro escondido e público diferente já foram feitos em 2026-11-20.
 - **Linguagem:** PHP, só PHP até a prova da Fase 1.
 - **Prova da Fase 1:** API de carteira digital com Pix simulado (ver `AGENTS.md`).
 
@@ -29,6 +30,7 @@
 
 ## Padrões de comunicação a cobrar
 - (2026-11-20) Responder o "o quê" sem o "por quê" (ex.: "o á precisa de 2 bytes").
+- (2026-11-20) Explicação em uma frase única, sem pontuação, mesmo quando pedidas 3 frases (prateleira, gerente de produto). Para público de fora, usa jargão ("tempo de compilação", "analisador estático").
 - (2026-11-20) Escrita: verbo no infinitivo no lugar do conjugado ("a CPU realizar", "o SO levar") e "e" no lugar de "é".
 
 ## Pendências do board
@@ -36,4 +38,5 @@
 
 ## Diário
 <!-- Uma linha por dia sobre o que aprendi. Vira história para entrevista. -->
+- 2026-11-20 (noite): compilado x interpretado. Provei com PHP que ele compila o arquivo inteiro antes de rodar (parse error não imprime nada) e que função inexistente só quebra na execução. Testes e PHPStan fazem o papel do compilador.
 - 2026-11-20: binário, ASCII x UTF-8 com `xxd` (strlen x mb_strlen), funil de memória, cache dentro da CPU, por que RAM e não SSD resolve lentidão.
