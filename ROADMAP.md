@@ -16,7 +16,7 @@ Estado atual do aluno: ver `PROGRESSO.md`. Regras das sessões e prova da Fase 1
 
 ## 1.1 Fundamentos
 Base: [CS50T semana 1](https://cs50.harvard.edu/technology/2017/weeks/1/)
-- [ ] Como funciona um computador (sem link)
+- [x] Como funciona um computador (sem link)
 - [ ] Como os programas rodam na memória (sem link)
 - [ ] Como os processadores funcionam (sem link)
 - [ ] Sistemas Operacionais (sem link)
