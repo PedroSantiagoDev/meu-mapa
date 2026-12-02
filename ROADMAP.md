@@ -17,11 +17,11 @@ Estado atual do aluno: ver `PROGRESSO.md`. Regras das sessões e prova da Fase 1
 ## 1.1 Fundamentos
 Base: [CS50T semana 1](https://cs50.harvard.edu/technology/2017/weeks/1/)
 - [x] Como funciona um computador (sem link)
-- [ ] Como os programas rodam na memória (sem link)
-- [ ] Como os processadores funcionam (sem link)
-- [ ] Sistemas Operacionais (sem link)
-- [ ] Linguagem compilada x interpretada: [CS50 for Business semana 2](https://cs50.harvard.edu/business/2017/weeks/2/)
-- [ ] Linux (Ubuntu ou Debian): [vídeo, Curso em Vídeo](https://www.youtube.com/watch?v=6nN2EglOqCM); [100 comandos essenciais](https://medium.com/@prateek.malhotra004/linux-command-cheat-sheet-100-essential-commands-for-system-administration-and-development-6ee91049d71a)
+- [x] Como os programas rodam na memória (sem link) 
+- [x] Como os processadores funcionam (sem link) 
+- [x] Sistemas Operacionais (sem link) 
+- [x] Linguagem compilada x interpretada: [CS50 for Business semana 2](https://cs50.harvard.edu/business/2017/weeks/2/)
+- [x] Linux (Ubuntu ou Debian): [vídeo, Curso em Vídeo](https://www.youtube.com/watch?v=6nN2EglOqCM); [100 comandos essenciais](https://medium.com/@prateek.malhotra004/linux-command-cheat-sheet-100-essential-commands-for-system-administration-and-development-6ee91049d71a)
 
 ## 1.2 Escolha uma linguagem
 Opções do board: C#, Java, Go, Python, PHP, Rust, JavaScript, Ruby, C++.
@@ -359,36 +359,6 @@ O link deste card aponta para um item que não existe mais no board. O conteúdo
 - [ ] System Design: [ByteByteGo](https://bytebytego.com/). O board avisa que a plataforma mudou de layout e ficou mais cara, mas que o conteúdo gratuito da aula continua lá. A plataforma do curso tem um vídeo mostrando como acessá-lo.
 
 🎉 **Fim do board**
-
----
-
-# Dicas de Sibelius Seraphini (fora do board)
-
-Indicado pelo aluno em 2026-11-08: [categoria Mentorship do zettelkasten](https://sibelius.github.io/zettelkasten/category/mentorship), com 41 notas curtas. As dicas abaixo são um resumo de 8 notas lidas pelo mentor e valem como opinião de um desenvolvedor experiente, não como pesquisa. A coluna "Onde entra" é uma sugestão do mentor, não do autor.
-
-| Dica | Fonte | Onde entra na trilha |
-|---|---|---|
-| Praticar lógica, algoritmos e estruturas de dados; pensar em entradas, transformações e saídas | [Erros comuns](https://sibelius.github.io/zettelkasten/mentorship/common-mistakes-of-developers) | 1.2, com prática contínua |
-| Não ficar só no que já domina; aprender mais de uma linguagem, banco e paradigma | [Erros comuns](https://sibelius.github.io/zettelkasten/mentorship/common-mistakes-of-developers) | Adiado: só PHP até a prova da Fase 1 (decisão de 2026-11-10); bancos diferentes na 2.1 |
-| Dominar o terminal e o editor; saber depurar e instrumentar o código | [Erros comuns](https://sibelius.github.io/zettelkasten/mentorship/common-mistakes-of-developers) | Linux (1.1) |
-| Programar com testes automatizados, código desacoplado e revisão de código | [Erros comuns](https://sibelius.github.io/zettelkasten/mentorship/common-mistakes-of-developers) | 2.2, 2.7 e 2.9 |
-| Escrever RFC e fazer prova de conceito antes de codar; estudar system design e escala | [Erros comuns](https://sibelius.github.io/zettelkasten/mentorship/common-mistakes-of-developers) | Fase 3 e fase final |
-| Melhorar fazendo: resolver problemas clássicos e reinventar a roda das suas ferramentas | [Habilidades técnicas](https://sibelius.github.io/zettelkasten/mentorship/improve-technical-skills) | Experimentos da trilha e API de carteira |
-| Estudar todo dia, mesmo que pouco; resolver problemas em vez de só consumir conteúdo | [Consistência](https://sibelius.github.io/zettelkasten/mentorship/how-to-maintain-consistency-in-studying) | Toda sessão |
-| A maior armadilha é não entender o que se está fazendo; copiar código é aceitável se você entender cada linha | [Armadilhas](https://sibelius.github.io/zettelkasten/mentorship/what-are-the-biggest-pitfalls-in-the-field-of-development), [copiar e colar](https://sibelius.github.io/zettelkasten/mentorship/is-it-bad-to-copy-and-paste-code) | Toda sessão |
-| Focar em conceitos, porque tecnologia nova costuma implementar conceitos que já existem; estudar a teoria e construir projetos | [Estrutura de aprendizado](https://sibelius.github.io/zettelkasten/mentorship/learning-structure) | Toda a trilha |
-| Sênior tem profundidade, amplitude, maturidade e lida com incerteza e trade-offs | [Júnior vs sênior](https://sibelius.github.io/zettelkasten/mentorship/junior-vs-senior) | Referência para as fases 2 e 3 |
-| Compartilhar o conhecimento: escrever, aprender em público e participar de comunidades | [Erros comuns](https://sibelius.github.io/zettelkasten/mentorship/common-mistakes-of-developers), [consistência](https://sibelius.github.io/zettelkasten/mentorship/how-to-maintain-consistency-in-studying) | Opcional: publicar a partir de `notas/` |
-
-## Leituras complementares (fora do board)
-Indicadas no guia "como evoluir de júnior a pleno usando IA" (2026-11-18). Texto, sem vídeo.
-- [Manual do PHP](https://www.php.net/manual/pt_BR/): fonte primária para tudo da linguagem
-- [PHP: The Right Way](https://phptherightway.com/): boas práticas modernas, de padrões de código a testes e segurança
-- [Documentação do PHPUnit](https://docs.phpunit.de/): testes dos katas e da prova da Fase 1
-- *Make It Stick* (Brown, Roediger, McDaniel): a ciência por trás de se testar e espaçar revisões
-- *Designing Data-Intensive Applications* (Kleppmann): da Fase 2 em diante (já está nas referências do board)
-
----
 
 # Referências do board
 
