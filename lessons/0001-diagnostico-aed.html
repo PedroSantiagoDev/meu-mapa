@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>0001 · Diagnóstico: onde você está antes de algoritmos</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<main>
+
+<header class="lesson">
+  <div class="kicker">Módulo AED · Lição 0001 · ~45 min</div>
+  <h1>Diagnóstico: onde você está antes de algoritmos</h1>
+  <p class="muted">Esta lição não ensina. Ela mede o que você já sabe para que as próximas lições comecem no ponto certo, nem fácil demais, nem impossível.</p>
+</header>
+
+<div class="note">Errar aqui é esperado e útil. Uma pergunta que você erra antes de estudar é lembrada melhor depois da correção do que uma pergunta que você nunca tentou. Chute com honestidade e marque a certeza com honestidade.</div>
+
+<h2>Regras</h2>
+<ul>
+  <li>Sem anotações, sem documentação do PHP, sem busca, sem IA.</li>
+  <li>Cronômetro: <strong>10 min</strong> para o quiz, <strong>35 min</strong> para o código.</li>
+  <li>Algumas questões são sobre coisas que você nunca estudou. Raciocine e chute.</li>
+</ul>
+
+<h2>Parte 1 · Quiz</h2>
+<p>A correção só aparece no fim, depois que você responder tudo.</p>
+
+<div class="quiz" data-quiz="q0001"></div>
+<script type="application/json" id="q0001">
+[
+  {
+    "stem": "No PHP 8, o que <code>var_dump(0 == \"a\");</code> imprime?",
+    "options": ["bool(true)", "NULL", "bool(false)", "TypeError"],
+    "answer": 2,
+    "why": "No PHP 8, quando um número é comparado com uma string <em>não numérica</em>, o número é convertido para string e a comparação é feita entre strings: <code>\"0\" == \"a\"</code>, que é falso. No PHP 7 o resultado era <code>true</code>, porque a string virava <code>0</code>. Isso é <em>type juggling</em> (conversão implícita). <a href=\"https://www.php.net/manual/pt_BR/migration80.incompatible.php\">Manual: mudanças incompatíveis do PHP 8</a>."
+  },
+  {
+    "stem": "O que <code>var_dump((int) \"12abc\");</code> imprime?",
+    "options": ["int(0)", "int(12)", "NULL", "TypeError"],
+    "answer": 1,
+    "why": "<code>(int)</code> é <em>type casting</em> (conversão explícita, você pede). Uma string que <em>começa</em> com dígitos vira o número desse começo: <code>12</code>. Compare com a questão 1: lá a conversão acontecia sozinha (juggling), aqui foi você que pediu (casting)."
+  },
+  {
+    "stem": "Uma lista telefônica tem 1.000.000 de nomes em ordem alfabética. Você abre no meio, descarta a metade onde o nome não pode estar e repete. No pior caso, quantas páginas você olha?",
+    "options": ["cerca de 1000", "cerca de 500000", "cerca de 1000000", "cerca de 20"],
+    "answer": 3,
+    "why": "Cada passo corta o problema pela metade: 1.000.000 → 500.000 → 250.000 → … → 1. Quantas vezes dá para dividir por 2? log₂(1.000.000) ≈ 20. Isso é <strong>busca binária</strong>, O(log n). Folhear página por página seria busca linear, O(n): até 1.000.000 olhadas. É a lição 0002."
+  },
+  {
+    "stem": "<pre><code>$a = [1, 2, 3];\n$b = $a;\n$b[] = 4;</code></pre>Depois disso, o que é verdade?",
+    "options": ["count($a) é 3", "count($a) é 4", "count($a) é 0", "count($a) é 1"],
+    "answer": 0,
+    "why": "Em PHP, atribuir um array <strong>copia o valor</strong>. <code>$b</code> é outro array, e mudar <code>$b</code> não muda <code>$a</code>. Por baixo, o PHP só copia de fato na hora da escrita (<em>copy-on-write</em>). Compare com a questão 5."
+  },
+  {
+    "stem": "<pre><code>$a = new stdClass();\n$a->x = 1;\n$b = $a;\n$b->x = 9;</code></pre>Depois disso, o que é verdade?",
+    "options": ["$a->x vale 1", "$a->x vale 0", "$a->x vale 9", "$a->x vale null"],
+    "answer": 2,
+    "why": "Com objetos é diferente: a variável guarda um <em>identificador</em> que aponta para o objeto. <code>$b = $a</code> copia esse identificador, então as duas variáveis apontam para o <strong>mesmo</strong> objeto. É a ideia de ponteiro do CS50 semana 4, que aparece na lição 0005. <a href=\"https://www.php.net/manual/en/language.oop5.references.php\">Manual: objetos e referências</a>."
+  },
+  {
+    "stem": "Você precisa inserir um elemento <strong>no começo</strong> de uma coleção com 1.000.000 de itens. Qual opção descreve melhor o custo?",
+    "options": ["Array PHP: custo constante", "Lista encadeada: custo constante", "Ambas estruturas: custo constante", "Ambas estruturas: custo linear"],
+    "answer": 1,
+    "why": "Num array de índices sequenciais, inserir no começo (<code>array_unshift</code>) obriga a renumerar todos os elementos: O(n). Numa lista encadeada, basta criar um nó que aponta para o antigo primeiro: O(1). A lista paga o preço em outro lugar: acessar o elemento de posição <em>i</em> custa O(n). Lição 0006."
+  },
+  {
+    "stem": "O Ctrl+Z de um editor desfaz primeiro a <em>última</em> ação feita. Que estrutura guarda o histórico?",
+    "options": ["Fila", "Árvore", "Grafo", "Pilha"],
+    "answer": 3,
+    "why": "O último que entra é o primeiro que sai (LIFO): isso é uma <strong>pilha</strong>. A fila é o contrário: o primeiro que entra é o primeiro que sai (FIFO), como uma fila de jobs. A call stack do seu programa também é uma pilha. Lição 0007."
+  },
+  {
+    "stem": "Com 1.000.000 de itens, qual destas operações fica mais lenta à medida que o número de itens cresce: <code>isset($mapa[$x])</code> ou <code>in_array($x, $lista)</code>?",
+    "options": ["Apenas o isset", "Apenas o in_array", "Ambos crescem igualmente", "Nenhum dos dois"],
+    "answer": 1,
+    "why": "<code>in_array</code> percorre a lista item por item: O(n). <code>isset</code> numa chave calcula o <em>hash</em> da chave e vai direto ao lugar dela: O(1) em média. O array do PHP é uma hash table. É um truque de backend que você vai usar a vida toda: para checar se um item existe, use as chaves. Lição 0008."
+  },
+  {
+    "stem": "O programa A depende de B, e o programa C depende de A. Em que ordem você precisa carregar tudo para rodar C?",
+    "options": ["B, A, C", "C, A, B", "A, B, C", "A, C, B"],
+    "answer": 0,
+    "why": "Primeiro vem quem não depende de ninguém (B), depois quem só depende do que já foi carregado (A), por último C. Isso se chama <strong>ordenação topológica</strong> de um grafo. É o que o Composer faz, e é o projeto final do módulo (guia, seção 6.2)."
+  },
+  {
+    "stem": "Qual estrutura um banco como MySQL (InnoDB) ou PostgreSQL usa para o índice padrão de uma tabela?",
+    "options": ["Pilha", "Fila", "Vetor", "Árvore-B"],
+    "answer": 3,
+    "why": "Árvore-B (na prática, a variante B+). É uma árvore baixa e larga: cada nó guarda muitas chaves, então poucos acessos a disco encontram qualquer linha, em O(log n). É por isso que <code>WHERE id = 5</code> com índice é rápido e sem índice varre a tabela inteira. Lição 0009, ponte para o 1.3 SQL."
+  }
+]
+</script>
+
+<h2>Parte 2 · Código (35 min)</h2>
+<p>Crie <code>lab/aed/00-diagnostico.php</code> e rode com <code>php lab/aed/00-diagnostico.php</code>. <strong>Não use</strong> <code>in_array</code>, <code>max</code>, <code>array_reverse</code>, <code>array_search</code> nem <code>sort</code>: o objetivo é ver o seu laço, não o que a biblioteca faz por você.</p>
+
+<ol class="tasks">
+  <li><code>contem(array $lista, int $alvo): bool</code> devolve se o alvo está na lista.</li>
+  <li><code>maior(array $nums): ?int</code> devolve o maior número, ou <code>null</code> se a lista estiver vazia.</li>
+  <li><code>inverter(array $v): array</code> devolve um novo array com os elementos em ordem inversa.</li>
+  <li><code>buscaBinaria(array $ordenado, int $alvo): int</code> devolve o <em>índice</em> do alvo, ou <code>-1</code> se ele não estiver no array. Você nunca estudou isso: use a ideia da questão 3 (lista telefônica). Uma tentativa errada vale mais do que deixar em branco.</li>
+  <li><strong>Meça, não acredite.</strong> Faça <code>contem</code> e <code>buscaBinaria</code> contarem quantas comparações fizeram. Rode as duas com <code>range(1, 1_000_000)</code>, procurando <code>999_999</code>, e imprima as duas contagens. O número bate com o que você respondeu na questão 3?</li>
+</ol>
+
+<div class="box small">
+  <strong>Quando terminar</strong>, mande para o mentor no chat:<br>
+  1) o placar e a tabela de certeza do quiz;<br>
+  2) o caminho do arquivo (eu leio e corrijo);<br>
+  3) em 2 ou 3 linhas, sem consulta: o que é busca binária e por que ela só funciona em array ordenado.
+</div>
+
+<h2>Depois da correção</h2>
+<p>Fonte primária para a próxima lição (0002, Big-O medindo): <a href="https://cs50.harvard.edu/x/notes/3/">CS50x 2026, notes da Lecture 3</a>, só as seções <em>Linear Search</em>, <em>Binary Search</em> e <em>Running Time</em>. Leia <strong>depois</strong> de mandar o diagnóstico, não antes. A versão em português, mais rigorosa: <a href="https://users.ime.usp.br/~pf/algoritmos/aulas/bubi.html">Feofiloff, Busca em vetor ordenado</a>.</p>
+
+<footer class="lesson">
+  Ficou confuso em alguma coisa? Pergunte ao mentor no chat: é para isso que ele está lá.<br>
+  Missão: <code>MISSION.md</code> · Próxima: 0002 Big-O medindo (busca linear x binária)
+</footer>
+
+</main>
+<script src="../assets/quiz.js"></script>
+</body>
+</html>

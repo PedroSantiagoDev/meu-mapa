@@ -25,11 +25,9 @@ Base: [CS50T semana 1](https://cs50.harvard.edu/technology/2017/weeks/1/)
 
 ## 1.2 Escolha uma linguagem
 Opções do board: C#, Java, Go, Python, PHP, Rust, JavaScript, Ruby, C++.
-**Escolhida: PHP**, em tudo (2026-11-10). Segunda linguagem: reavaliar depois da prova da Fase 1.
-Base: [CS50 Python](https://cs50.harvard.edu/python/), depois [CS50x](https://cs50.harvard.edu/x/)
-- [ ] Lógica de programação: indicado pelo aluno: [erros comuns, Sibelius](https://sibelius.github.io/zettelkasten/mentorship/common-mistakes-of-developers) (lógica como fundamento; exercícios no estilo LeetCode; código como entradas, transformações e saídas). Estudada junto com o item de algoritmos abaixo: cada algoritmo serve de exercício de lógica
-- [ ] Algoritmos e estruturas de dados: [CS50x](https://cs50.harvard.edu/x/). Complemento indicado pelo aluno em 2026-11-13: [The Last Algorithms Course You'll Need, ThePrimeagen](https://frontendmasters.com/courses/algorithms/) (grátis com conta, cerca de 9h20, em TypeScript: implementar em PHP). Prática em estilo kata, como no [kata-machine](https://github.com/ThePrimeagen/kata-machine): reimplementar do zero, sem consulta, em dias diferentes
-  - PDFs locais do aluno (2026-11-13): `guia_algoritmo+e+estrutura+de+dados_wainejr_NOV24-3.pdf` (Waine Oliveira Jr., 23 páginas, em `arquivo/`: mapa de tópicos e listas de problemas, não ensina; presume for/if/while. Usar só aqui na 1.2, como lista de problemas: não estudar inteiro) e `Algoritmos - Teoria e Prática` (Cormen, 1042 páginas: referência por seção, não para ler inteiro). Seções do Cormen para este subtópico: 2.1 Ordenação por inserção, 2.2 Análise de algoritmos, 10.1 Pilhas e filas, 10.2 Listas ligadas. Os capítulos 4 e 5 (recorrências, probabilidade) ficam fora
+**Escolhida: PHP**
+- [x] Lógica de programação:[CS50 Python](https://cs50.harvard.edu/python/)
+- [x] Algoritmos e estruturas de dados: [CS50x](https://cs50.harvard.edu/x/)
 - [ ] Paradigmas: Procedural (sem link)
 - [ ] Paradigmas: Funcional (sem link)
 - [ ] Paradigmas: Orientação a Objetos: abstração, herança, polimorfismo, encapsulamento (sem link)
